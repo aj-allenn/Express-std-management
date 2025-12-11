@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  padding: 20px;
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+form {
+  background: white;
+  padding: 20px;
+  width: 420px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+form div {
+  margin-bottom: 12px;
+}
+
+label {
+  font-weight: 600;
+  color: #444;
+}
+
+input {
+  margin-left: 10px;
+  padding: 8px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#saveBtn {
+  background: #4CAF50;
+  color: white;
+}
+
+#clearBtn {
+  background: #f44336;
+  color: white;
+}
+
+#studentsTable {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+#studentsTable th,
+#studentsTable td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+#studentsTable th {
+  background: #333;
+  color: white;
+  font-size: 15px;
+}
+
+#studentsTable tr:hover {
+  background: #f1f1f1;
+}
+
+.action-btn {
+  padding: 6px 12px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background: #2196F3;
+  color: white;
+}
+
+.delete-btn {
+  background: #e91e63;
+  color: white;
+}
+
+
