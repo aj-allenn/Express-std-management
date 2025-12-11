@@ -1,108 +1,3 @@
-// const apiBase="/api/stdlist";
-
-// const form=document.getElementById("stdForm");
-
-
-// async function fetchStudents() {
-//   const res = await fetch(apiBase);
-//   const list = await res.json();
-//   const tbody = document.querySelector("#studentsTable tbody");
-//   tbody.innerHTML = "";
-//   list.forEach(s => {
-//     const tr = document.createElement("tr");
-//     tr.innerHTML = `
-//       <td>${s.name}</td>
-//       <td>${s.email}</td>
-//       <td>${s.rollNumber}</td>
-//       <td>${s.marks.Maths}, ${s.marks.Physics}, ${s.marks.Chemistry}</td>
-//       <td>
-//         <button data-id="${s._id}" class="edit">Edit</button>
-//         <button data-id="${s._id}" class="del">Delete</button>
-//       </td>
-//     `;
-//     tbody.appendChild(tr);
-//   });
-// }
-
-// async function submitForm(e) {
-//   e.preventDefault();
-//   const id = $("studentId").value;
-//   const payload = {
-//     name: $("name").value,
-//     email: $("email").value,
-//     rollNumber: $("rollNumber").value,
-//     marks: {
-//       subject1: Number($("subject1").value),
-//       subject2: Number($("subject2").value),
-//       subject3: Number($("subject3").value)
-//     }
-//   };
-//    if(id){
-//     const res=await fetch(`${apiBase}/${id}`,{
-//         method:"PUT",
-//         headers:{"Content-Type":"application/json"},
-//         body:JSON.stringify(payload)
-
-//     });
-//     if(!res.ok) alert("Update failed");
-//    }else{
-//     const res = await fetch(apiBase, {
-//       method: "POST",
-//       headers: { "Content-Type": "application/json" },
-//       body: JSON.stringify(payload)
-//     });
-//     if (!res.ok) alert("Create failed");
-//    }
-//    clearForm();
-//    await fetchStudents();
-
-// }
-
-// function clearForm(){
-//      document.getElementById("studentId").value="";
-//      document.getElementById("name").value="";
-//      document.getElementById("email").value="";
-//      document.getElementById("rollnumber").value="";
-//      document.getElementById("subject1").value="";
-//      document.getElementById("subject2").value="";
-//      document.getElementById("subject3").value="";
-
-// }
-
-// document.getElementById("stdForm").addEventListener("submit",submitForm);
-// document.getElementById("clearBtn").addEventListener("click",()=>{
-//     clearForm();
-// });
-
-
-// //edit section
-
-//   async function editStudent(id) {
-//     const res = await fetch(`${apiBase}/${id}`);
-//     const student = await res.json();
-
-//     document.getElementById("name").value = student.name;
-//     document.getElementById("email").value = student.email;
-//     document.getElementById("rollNumber").value = student.rollNumber;
-
-//     document.getElementById("subject1").value = student.marks.Maths;
-//     document.getElementById("subject2").value = student.marks.Physics;
-//     document.getElementById("subject3").value = student.marks.Chemistry;
-
-//     studentId.value = student._id;
-
-//   }
-
-//   async function deleteStudent(id) {
-//     if (confirm("Are you sure you want to delete this student?")) {
-//         await fetch(`${apiBase}/${id}`, {
-//             method: "DELETE"
-//         });
-//         loadStudents();
-//     }
-// }
-
-
 const apiBase = "/api/stdlist";
 
 const form = document.getElementById("stdForm");
@@ -144,7 +39,7 @@ async function fetchStudents() {
   });
 }
 
-// Submit Form
+// Submit section
 async function submitForm(e) {
   e.preventDefault();
 
